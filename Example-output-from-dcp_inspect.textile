@@ -1,0 +1,63 @@
+```text
+ dcp_inspect: ["plugfests/fox/cpl-metadata-tkr-dcp/"] 
+ Found 1 Assetmap candidate: ["d4414283-82fe-4a25-af0a-1cc73e137a7b/ASSETMAP.xml"]
+ AM Schema check: OK: plugfests/fox/cpl-metadata-tkr-dcp/d4414283-82fe-4a25-af0a-1cc73e137a7b/ASSETMAP.xml
+
+ Found 1 Assetmap
+ Assetmap 03571c00-e0b5-41e4-976c-2f75ceee2838: d4414283-82fe-4a25-af0a-1cc73e137a7b/ASSETMAP.xml
+ Assetmap 03571c00-e0b5-41e4-976c-2f75ceee2838 lists 4 assets:
+ dda733ad-8051-428f-98a0-757ba38e4823: d4414283-82fe-4a25-af0a-1cc73e137a7b/dda733ad-8051-428f-98a0-757ba38e4823.mxf
+ d8ea5c66-da57-45c1-a024-574cbc2e58e7: d4414283-82fe-4a25-af0a-1cc73e137a7b/pkl-d8ea5c66-da57-45c1-a024-574cbc2e58e7.xml
+ d4414283-82fe-4a25-af0a-1cc73e137a7b: d4414283-82fe-4a25-af0a-1cc73e137a7b/cpl-d4414283-82fe-4a25-af0a-1cc73e137a7b.xml
+ ec51f11a-5168-4cc6-93bf-a52c006a516c: d4414283-82fe-4a25-af0a-1cc73e137a7b/ec51f11a-5168-4cc6-93bf-a52c006a516c.mxf
+ Assetmap 03571c00-e0b5-41e4-976c-2f75ceee2838 lists 1 PKL:
+ PKL d8ea5c66-da57-45c1-a024-574cbc2e58e7: file present: d4414283-82fe-4a25-af0a-1cc73e137a7b/pkl-d8ea5c66-da57-45c1-a024-574cbc2e58e7.xml
+ 
+ Found 1 packing list
+ PKL d8ea5c66-da57-45c1-a024-574cbc2e58e7 Schema check: OK
+ PKL d8ea5c66-da57-45c1-a024-574cbc2e58e7 Signature check: OK
+ PKL d8ea5c66-da57-45c1-a024-574cbc2e58e7 lists 1 composition
+ CPL file present: d4414283-82fe-4a25-af0a-1cc73e137a7b: d4414283-82fe-4a25-af0a-1cc73e137a7b/cpl-d4414283-82fe-4a25-af0a-1cc73e137a7b.xml
+
+ Found 1 composition
+ CPL file present: d4414283-82fe-4a25-af0a-1cc73e137a7b: d4414283-82fe-4a25-af0a-1cc73e137a7b/cpl-d4414283-82fe-4a25-af0a-1cc73e137a7b.xml
+
+ CPL d4414283-82fe-4a25-af0a-1cc73e137a7b Schema check: OK
+ CPL d4414283-82fe-4a25-af0a-1cc73e137a7b Signature check: OK
+ Signer:           /O=Twentieth Century Fox Film Corporation D-Cinema/OU=Fox Technology Packager Oscar/CN=CS.OSCAR.FTG.NA.DISTRIBUTION.DC.FOX.COM/dnQualifier=MuC+5zXb8ZX+FNfZer3gj3wwuxM=
+ Signer issuer:    /O=Twentieth Century Fox Film Corporation D-Cinema/OU=Fox Technology Certificate Authority/CN=.CA.FTG.NA.DISTRIBUTION.DC.FOX.COM/dnQualifier=1SsYEHm+MOOFdtXqqUL6rvwFB9w=
+ CPL Id:           d4414283-82fe-4a25-af0a-1cc73e137a7b
+ CPL file:         d4414283-82fe-4a25-af0a-1cc73e137a7b/cpl-d4414283-82fe-4a25-af0a-1cc73e137a7b.xml
+ CPL type:         SMPTE ("http://www.smpte-ra.org/schemas/429-7/2006/CPL")
+ ContentTitleText: SOUND-OF-MUSIC-TKR-Test
+ AnnotationText:   SOUND-OF-MUSIC-TKR-Test
+ ContentKind:      test
+ IssueDate:        2011-12-15T21:11:25-08:00 (Thursday Dec 15 2011 21:11)
+ Issuer:           Twentieth Century Fox Packaging (POLY)
+ Creator:          radford
+ CompositionMetadataAsset:
+                   TheaterKeyRetrieval: 
+            http://www.foxkeys.com/kdm/d4414283-82fe-4a25-af0a-1cc73e137a7b/fac50249c7/
+            http://www.foxkeys.com/kdm/
+          
+                   ReleaseRegion: US
+                   Distributor: 20th Century Fox
+                   Facility: 20th Century Fox
+                   StereoscopicLuminance: 12
+                   MainSoundConfiguration: 5.1
+                   MainPictureActiveArea: 4096x2160
+ Number of Reels:  3
+ Reel 1:
+    554  00:00:23+02 @ 24  dda733ad-8051-428f-98a0-757ba38e4823  MainPicture	(SMPTE, 00:02:46+18, encrypted, 4096x2160, pictures)
+    554  00:00:23+02 @ 24  ec51f11a-5168-4cc6-93bf-a52c006a516c  MainSound	(SMPTE, 00:02:46+17, encrypted, audio)
+ Reel 2:
+     24  00:00:01+00 @ 24  dda733ad-8051-428f-98a0-757ba38e4823  MainPicture	(SMPTE, 00:02:46+18, encrypted, 4096x2160, pictures)
+     24  00:00:01+00 @ 24  ec51f11a-5168-4cc6-93bf-a52c006a516c  MainSound	(SMPTE, 00:02:46+17, encrypted, audio)
+ Reel 3:
+   3423  00:02:22+15 @ 24  dda733ad-8051-428f-98a0-757ba38e4823  MainPicture	(SMPTE, 00:02:46+18, encrypted, 4096x2160, pictures)
+   3423  00:02:22+15 @ 24  ec51f11a-5168-4cc6-93bf-a52c006a516c  MainSound	(SMPTE, 00:02:46+17, encrypted, audio)
+ Total duration:
+   4001  00:02:46+17 @ 24
+ 
+ Info: Validated: 1 Assetmap, 1 PKL, 1 CPL
+```
