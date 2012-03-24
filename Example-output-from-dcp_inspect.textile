@@ -1,4 +1,4 @@
-See the "pastie":http://pastie.org/pastes/3660260/text or below:
+See the "pastie":http://pastie.org/pastes/3660293/text or below:
 
 ```text
  dcp_inspect v1.2012.03.24: ["som-tkr/"] 
