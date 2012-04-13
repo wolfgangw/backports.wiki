@@ -29,7 +29,7 @@ h3. Compositions
 
 h3. Package trees
 
-You can run @dcp_inspect@ to check a whole tree of packages. For example running @dcp_inspect@ over my test tree of DCPs (with lots of broken, corrupted or outright weird packages, missing or incomplete assets and compositions, schema errors and all that) will produce
+You can run "dcp_inspect":https://github.com/wolfgangw/backports#readme to check a whole tree of packages. For example running "dcp_inspect":https://github.com/wolfgangw/backports#readme over my test tree of DCPs (with lots of broken, corrupted or outright weird packages, missing or incomplete assets and compositions, schema errors and all that) will produce
 
 ```text
 [ 688 error and 76 hint messages omitted here ... ]
@@ -81,7 +81,7 @@ Hints are messages which you may want to look into but which are not considered 
 
 h3. Full report
 
-Here is the @dcp_inspect@ output for Mike Radford's test package @TKR-TEST-1-22-2012@ ("raw pastie":http://pastie.org/pastes/3782163/text):
+Here is the "dcp_inspect":https://github.com/wolfgangw/backports#readme output for Mike Radford's test package @TKR-TEST-1-22-2012@ ("raw pastie":http://pastie.org/pastes/3782163/text):
 
 ```text
  dcp_inspect v1.2012.04.11: ["som-tkr/"] 
