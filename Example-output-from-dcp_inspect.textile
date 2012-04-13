@@ -1,8 +1,90 @@
-See the "pastie":http://pastie.org/pastes/3660293/text or below:
+h3. Compositions
+
+"dcp_inspect":https://github.com/wolfgangw/backports#readme started out as an overview tool in "dietrich":https://github.com/wolfgangw/dietrich/wiki, to easily see what a composition (CPL, CompositionPlaylist) was made of. Here's the composition snippet of a "dcp_inspect":https://github.com/wolfgangw/backports#readme run:
 
 ```text
- dcp_inspect v1.2012.03.24: ["som-tkr/"] 
- Looking for Assetmap candidates: Done                                                     
+ CPL eece17de-77e8-4a55-9347-b6bab5724b9f: Schema check: OK
+ CPL eece17de-77e8-4a55-9347-b6bab5724b9f: Signature check: OK
+ Signer:           /O=wolfgangw.github.com/OU=ca.wolfgangw.github.com/CN=CS.wolfgangw.smpte-430-2.leaf/dnQualifier=OxfjWkgv2eJdAoe6h+MWU+bJpZQ=
+ Signer issuer:    /O=wolfgangw.github.com/OU=ca.wolfgangw.github.com/CN=.wolfgangw.smpte-430-2.intermediate/dnQualifier=tFRIKbZGHS41l8izvl2bUdVyXBQ=
+ CPL Id:           eece17de-77e8-4a55-9347-b6bab5724b9f
+ CPL file:         cpl_eece17de-77e8-4a55-9347-b6bab5724b9f_.xml
+ CPL type:         SMPTE (http://www.smpte-ra.org/schemas/429-7/2006/CPL)
+ ContentTitleText: TONEPLATES-SMPTE-ENCRYPTED_TST_F_XX-XX_ITL-TD_51-XX_2K_WOE_20111001_WOE_OV
+ 	Language audio and subtitles: XX-XX
+ AnnotationText:   TONEPLATES-SMPTE-ENCRYPTED_TST_F_XX-XX_ITL-TD_51-XX_2K_WOE_20111001_WOE_OV
+ ContentKind:      test
+ IssueDate:        2011-10-01T17:00:48+02:00 (Saturday Oct 1 2011 17:00)
+ Issuer:           WOE
+ Creator:          cinemaslides v0.2011.10.01 smpte cpl
+ Number of Reels:  1
+ Reel 1:
+    144  00:00:06+00 @ 24/1  6196fa54-cb27-45f0-a3a9-c0130b2f698e  MainPicture	(SMPTE, 00:00:06+00, encrypted, 1998x1080, pictures)
+    144  00:00:06+00 @ 24/1  5c851c7b-79fd-411d-86ad-dd78e0e8f31a  MainSound	(SMPTE, 00:00:06+00, encrypted, 6 channels, audio)
+ Total duration:
+    144  00:00:06+00 @ 24/1
+ Composition type: SMPTE
+ Composition complete
+```
+
+h3. Package trees
+
+You can run @dcp_inspect@ to check a whole tree of packages. For example running @dcp_inspect@ over my test tree of DCPs (with lots of broken, corrupted or outright weird packages, missing or incomplete assets and compositions, schema errors and all that) will produce
+
+```text
+[ 688 error and 76 hint messages omitted here ... ]
+ Info: Found 142 Assetmaps
+ Info: Found 147 Packages with total size 22.117 GB (Listed: 3.403 TB)
+ Info: Found 142 Assetmaps, 147 Packages (79 signed/66 verified), 157 Compositions (89 signed/73 verified)
+ Info: 688 Errors, 76 Hints
+```
+
+h3. Error messages
+
+"dcp_inspect":https://github.com/wolfgangw/backports#readme will produce detailed error messages with a 1:1 mapping: Each problem its own message. No dumbing it down here. Some example error messages:
+
+```text
+ Error: SMPTE Reel 1: Sound: Missing reference: CPL c1bd51a6-fbba-4768-91d1-283d5fc96a4e: opendcp-test-digest/c1bd51a6-fbba-4768-91d1-283d5fc96a4e_cpl.xml
+```
+
+```text
+ Error: Signature: a24f20b6-cbf1-4653-8e8c-d65042c104de: ./plugfests/gdc/GDC_Interop_Test_Content_V3/CPL_a24f20b6-cbf1-4653-8e8c-d65042c104de.xml: {"/dnQualifier=y4ClhlYtHRJhlLJjg4PS9yHhlL0=/OU=CA.GDC-TECH.COM/O=CA.GDC-TECH.COM/CN=LE MD SM SPB.E00012.EN1000.ENCODERS.PRODUCTS.CA.GDC-TECH.COM"=>[], "/dnQualifier=DMfgRGgaWX93ODhb5hCqhwF1ybU=/OU=CA.GDC-TECH.COM/O=CA.GDC-TECH.COM/CN=.EN1000.ENCODERS.PRODUCTS.CA.GDC-TECH.COM"=>["basicConstraints not marked critical"], "/dnQualifier=GYc6UTFI5Z5mDW9YfqvN9Z3Idv8=/OU=CA.GDC-TECH.COM/O=CA.GDC-TECH.COM/CN=.ENCODERS.PRODUCTS.CA.GDC-TECH.COM"=>["basicConstraints not marked critical"], "/dnQualifier=X5jH73PRiV9VLZCknh46mFpvgBA=/OU=CA.GDC-TECH.COM/O=CA.GDC-TECH.COM/CN=.PRODUCTS.CA.GDC-TECH.COM"=>["basicConstraints not marked critical"], "/dnQualifier=8WpVF0ZLGuBdAYIBY7lxeYTSzYg=/OU=CA.GDC-TECH.COM/O=CA.GDC-TECH.COM/CN=.CA.GDC-TECH.COM"=>["basicConstraints not marked critical"]}
+```
+
+```text
+ Error: Composition incomplete: Broken assets: CPL a278fc5b-47a9-4f31-9a41-a9844eb33668: directcinema.de/Richter_TRL_DCP/a278fc5b-47a9-4f31-9a41-a9844eb33668_cpl.xml: ["8eaaea72-4cd7-4bd1-88ab-06a1cec63a34"]
+```
+
+```text
+ Error: Composition incomplete: SMPTE reels require both MainPicture and MainSound: Reel 1 incomplete: CPL 6dc49d56-feab-4975-af3c-e4e8bcd7b003: dcp_crossfade_1_2_3_4_5/cpl.xml
+```
+
+h3. Hints
+
+Hints are messages which you may want to look into but which are not considered to be errors. Wide range of possible messages here and I'm not done with these either. Some examples:
+
+```text
+ Hint: UUID case mismatch: AM 105b8ea3-b689-4fcf-a080-6507930fd7c6 PIRANHA_3D_FTR_S_51_2K_100910_BBM/ASSETMAP: ./PIRANHA_3D_FTR_S_51_2K_100910_BBM/d34ed700-593f-4571-b6c0-27ba258ea302/Piranhas3D_FTR_einUT.xml: Listed: d34ed700-593f-4571-b6c0-27ba258ea302 Asset: D34ED700-593F-4571-B6C0-27BA258EA302
+```
+
+```text
+ Hint: Asset UUID and filename UUID component mismatch: e2b6dd50-6313-4319-8099-f2d5984ae9f6 -> 2a48f7a7-cc49-40f9-b0aa-ce76df3fc790_picture.mxf
+```
+
+```text
+ Hint: Composition incomplete: Supplemental/VF/External: CPL 046adcd9-e693-4256-88c0-57390baa6960: o_somma_luce/O-SOMMA-LUCE_FTR-1_F_IT-DE_20-IT_2K_ANDOLFI_20100303_MIK_VF2/CPL_046adcd9-e693-4256-88c0-57390baa6960.xml
+```
+
+```text
+ Hint: Composition type: Mixed: Supplemental/VF/External: CPL bffdf82a-a475-4219-8ede-d9b0a28dad29: dcp_subtitles_interop_pngs/cpl.xml: ["SMPTE", "SMPTE", "SMPTE", "Interop"]
+```
+
+h3. Full report
+
+Here is the @dcp_inspect@ output for Mike Radford's test package @TKR-TEST-1-22-2012@ ("raw pastie":http://pastie.org/pastes/3782163/text):
+
+```text
+ dcp_inspect v1.2012.04.11: ["som-tkr/"] 
  Found 1 Assetmap candidate: ["fe7481c2-1831-4aae-855c-ebde55fb3112/ASSETMAP.xml"]
  AM Schema check: OK: som-tkr/fe7481c2-1831-4aae-855c-ebde55fb3112/ASSETMAP.xml
  
@@ -44,7 +126,7 @@ See the "pastie":http://pastie.org/pastes/3660293/text or below:
  Signer issuer:    /O=Twentieth Century Fox Film Corporation D-Cinema/OU=Fox Technology Certificate Authority/CN=.CA.FTG.NA.DISTRIBUTION.DC.FOX.COM/dnQualifier=1SsYEHm+MOOFdtXqqUL6rvwFB9w=
  CPL Id:           fe7481c2-1831-4aae-855c-ebde55fb3112
  CPL file:         fe7481c2-1831-4aae-855c-ebde55fb3112/cpl-fe7481c2-1831-4aae-855c-ebde55fb3112.xml
- CPL type:         SMPTE ("http://www.smpte-ra.org/schemas/429-7/2006/CPL")
+ CPL type:         SMPTE (http://www.smpte-ra.org/schemas/429-7/2006/CPL)
  ContentTitleText: TKR-TEST-1-22-2012
  AnnotationText:   TKR-TEST-1-22-2012
  ContentKind:      test
@@ -78,6 +160,10 @@ See the "pastie":http://pastie.org/pastes/3660293/text or below:
  Info: Hash value: OK: fe7481c2-1831-4aae-855c-ebde55fb3112: som-tkr/fe7481c2-1831-4aae-855c-ebde55fb3112/cpl-fe7481c2-1831-4aae-855c-ebde55fb3112.xml: yMflWTGAet0YFNrgwHZjheOFw04=
  Info: Hash value: OK: ec51f11a-5168-4cc6-93bf-a52c006a516c: som-tkr/fe7481c2-1831-4aae-855c-ebde55fb3112/ec51f11a-5168-4cc6-93bf-a52c006a516c.mxf: oslj6WUjhaQyjcc3DAWTZcRIoDo=
  Info: Found 1 Package with total size 4.968 GB
- Info: Validated 1 Assetmap, 1 Package, 1 Composition
+ Info: Found 1 Assetmap, 1 Package (1 signed/1 verified), 1 Composition (1 signed/1 verified)
  Info: 0 Errors, 0 Hints
 ```
+
+h3. Verbosity and exit codes
+
+Run "dcp_inspect":https://github.com/wolfgangw/backports#readme with the @-v quiet@ switch to completely turn off output to the console and use its exit codes instead.
