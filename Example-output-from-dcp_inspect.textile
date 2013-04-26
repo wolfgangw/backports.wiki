@@ -3,7 +3,7 @@ h3. Compositions
 "dcp_inspect":https://github.com/wolfgangw/backports#readme started out as an overview tool in "dietrich":https://github.com/wolfgangw/dietrich/wiki, to easily see what a composition (CPL, CompositionPlaylist) was made of. Here's the composition snippet of a "dcp_inspect":https://github.com/wolfgangw/backports#readme run:
 
 ```text
-CPL eece17de-77e8-4a55-9347-b6bab5724b9f: Schema check: OK
+ CPL eece17de-77e8-4a55-9347-b6bab5724b9f: Schema check: OK
  CPL eece17de-77e8-4a55-9347-b6bab5724b9f: Signature check: OK
  Signer:           /O=wolfgangw.github.com/OU=ca.wolfgangw.github.com/CN=CS.wolfgangw.smpte-430-2.leaf/dnQualifier=OxfjWkgv2eJdAoe6h+MWU+bJpZQ=
  Signer issuer:    /O=wolfgangw.github.com/OU=ca.wolfgangw.github.com/CN=.wolfgangw.smpte-430-2.intermediate/dnQualifier=tFRIKbZGHS41l8izvl2bUdVyXBQ=
