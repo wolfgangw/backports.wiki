@@ -174,4 +174,8 @@ Info: 0 Errors, 6 Hints
 
 h3. Verbosity and exit codes
 
-Run "dcp_inspect":https://github.com/wolfgangw/backports#readme with the @-v quiet@ switch to completely turn off output to the console and use its exit codes instead.
+* Run "dcp_inspect":https://github.com/wolfgangw/backports#readme with the @-v quiet@ switch to completely turn off output to the console and use its exit codes instead.
+
+* Use @--verbosity errors@, @hints@, @info@ or @cpl@ to further control verbosity.
+
+* Use the @--logfile@ option to get back a full report file, independent of your verbosity setting.
