@@ -3,33 +3,31 @@ h3. Compositions
 Here's the composition snippet of a "dcp_inspect":https://github.com/wolfgangw/backports#readme run:
 
 ```text
-Found 1 Composition
-CPL file present ✅: bcacaf02-d307-4beb-bdf3-2d99a08bdba5: vmshare/Fraueninitiati_SHR-25_F-133_DE-XX_DE_51_2K_FMM_20230926_FMM_SMPTE_OV/CPL_bcacaf02-d307-4beb-bdf3-2d99a08bdba5.xml
+ Found 1 Composition
+ CPL file present ✅: bcacaf02-d307-4beb-bdf3-2d99a08bdba5: Fraueninitiati_SHR-25_F-133_DE-XX_DE_51_2K_FMM_20230926_FMM_SMPTE_OV/CPL_bcacaf02-d307-4beb-bdf3-2d99a08bdba5.xml
 
-CPL bcacaf02-d307-4beb-bdf3-2d99a08bdba5: Schema check: OK ✅
-CPL bcacaf02-d307-4beb-bdf3-2d99a08bdba5: Signature check: OK ✅
-Signer:           /dnQualifier=sinfthkEo7R3zuByoGGkMVf6WvY=/CN=CS.EASYDCPCREATOR.v3411..FILMMUSEUM.INFO/OU=.DCINEMA.FRAUNHOFER.DE/O=.DCINEMA.FRAUNHOFER.DE
-Signer issuer:    /O=.DCINEMA.FRAUNHOFER.DE/OU=.DCINEMA.FRAUNHOFER.DE/CN=.EASYDCP-CREATOR.DCINEMA.FRAUNHOFER.DE/dnQualifier=w1KRD\/ugKFdJLb0S8PyfuNZBDcM=
-CPL Id:           bcacaf02-d307-4beb-bdf3-2d99a08bdba5
-CPL file:         vmshare/Fraueninitiati_SHR-25_F-133_DE-XX_DE_51_2K_FMM_20230926_FMM_SMPTE_OV/CPL_bcacaf02-d307-4beb-bdf3-2d99a08bdba5.xml
-CPL type:         SMPTE (http://www.smpte-ra.org/schemas/429-7/2006/CPL)
-ContentTitleText: Fraueninitiati_SHR-25_F-133_DE-XX_DE_51_2K_FMM_20230926_FMM_SMPTE_OV
+ CPL bcacaf02-d307-4beb-bdf3-2d99a08bdba5: Schema check: OK ✅
+ CPL bcacaf02-d307-4beb-bdf3-2d99a08bdba5: Signature check: OK ✅
+ Signer:           (Nov 21 2018-Jun 14 2031) /dnQualifier=sinfthkEo7R3zuByoGGkMVf6WvY=/CN=CS.EASYDCPCREATOR.v3411..FILMMUSEUM.INFO/OU=.DCINEMA.FRAUNHOFER.DE/O=.DCINEMA.FRAUNHOFER.DE
+ Signer issuer:    (Jun 21 2011-Jun 15 2031) /O=.DCINEMA.FRAUNHOFER.DE/OU=.DCINEMA.FRAUNHOFER.DE/CN=.EASYDCP-CREATOR.DCINEMA.FRAUNHOFER.DE/dnQualifier=w1KRD\/ugKFdJLb0S8PyfuNZBDcM=
+ CPL Id:           bcacaf02-d307-4beb-bdf3-2d99a08bdba5
+ CPL file:         Fraueninitiati_SHR-25_F-133_DE-XX_DE_51_2K_FMM_20230926_FMM_SMPTE_OV/CPL_bcacaf02-d307-4beb-bdf3-2d99a08bdba5.xml
+ CPL type:         SMPTE (http://www.smpte-ra.org/schemas/429-7/2006/CPL)
+ ContentTitleText: Fraueninitiati_SHR-25_F-133_DE-XX_DE_51_2K_FMM_20230926_FMM_SMPTE_OV
         Language audio and subtitles: DE-XX
-AnnotationText:   Fraueninitiati_SHR-25_F-133_DE-XX_DE_51_2K_FMM_20230926_FMM_SMPTE_OV
-ContentKind:      short
-IssueDate:        2023-09-26T16:36:39+02:00 (Tuesday Sep 26 2023 16:36)
-Issuer:           FMM
-Creator:          fhg
-Number of Reels:  1
-Reel 1:
- 19120  00:12:44:20 @ 25.0  Entry 00:00:00:00  fa85a5fa  MainPicture    (SMPTE, 00:12:44:20, encrypted, 1998x1080, avg 39.34 Mb/s, max 63.48 Mb/s, pictures
-)
- 19120  00:12:44:20 @ 25.0  Entry 00:00:00:00  679952df  MainSound      (SMPTE, 00:12:44:20, encrypted, 6ch 48kHz 24bps, audio)
-Total duration:
- 19120  00:12:44:20 @ 25.0
-CPL bcacaf02-d307-4beb-bdf3-2d99a08bdba5: Composition summary: "Fraueninitiati_SHR-25_F-133_DE-XX_DE_51_2K_FMM_20230926_FMM_SMPTE_OV", SMPTE, KDM required,
- 2D, Flat, 2K, Avg 39.34 Mb/s, 00:12:44:20, 25.0 fps
-Composition complete ✅
+ AnnotationText:   Fraueninitiati_SHR-25_F-133_DE-XX_DE_51_2K_FMM_20230926_FMM_SMPTE_OV
+ ContentKind:      short
+ IssueDate:        2023-09-26T16:36:39+02:00 (Tuesday Sep 26 2023 16:36)
+ Issuer:           FMM
+ Creator:          fhg
+ Number of Reels:  1
+ Reel 1:
+  19120  00:12:44:20 @ 25.0  Entry 00:00:00:00  fa85a5fa  MainPicture   (SMPTE, 00:12:44:20, encrypted, 1998x1080, avg 39.34 Mb/s, max 63.48 Mb/s, pictures)
+  19120  00:12:44:20 @ 25.0  Entry 00:00:00:00  679952df  MainSound     (SMPTE, 00:12:44:20, encrypted, 6ch 48kHz 24bps, audio)
+ Total duration:
+  19120  00:12:44:20 @ 25.0
+ CPL bcacaf02-d307-4beb-bdf3-2d99a08bdba5: Composition summary: "Fraueninitiati_SHR-25_F-133_DE-XX_DE_51_2K_FMM_20230926_FMM_SMPTE_OV", SMPTE, KDM required, 2D, Flat, 2K, Avg 39.34 Mb/s, 00:12:44:20, 25.0 fps
+ Composition complete ✅
 ```
 
 h3. Package trees
@@ -53,15 +51,17 @@ h3. Error messages
 ```
 
 ```text
- Error: Signature: a24f20b6-cbf1-4653-8e8c-d65042c104de: ./plugfests/gdc/GDC_Interop_Test_Content_V3/CPL_a24f20b6-cbf1-4653-8e8c-d65042c104de.xml: {"/dnQualifier=y4ClhlYtHRJhlLJjg4PS9yHhlL0=/OU=CA.GDC-TECH.COM/O=CA.GDC-TECH.COM/CN=LE MD SM SPB.E00012.EN1000.ENCODERS.PRODUCTS.CA.GDC-TECH.COM"=>[], "/dnQualifier=DMfgRGgaWX93ODhb5hCqhwF1ybU=/OU=CA.GDC-TECH.COM/O=CA.GDC-TECH.COM/CN=.EN1000.ENCODERS.PRODUCTS.CA.GDC-TECH.COM"=>["basicConstraints not marked critical"], "/dnQualifier=GYc6UTFI5Z5mDW9YfqvN9Z3Idv8=/OU=CA.GDC-TECH.COM/O=CA.GDC-TECH.COM/CN=.ENCODERS.PRODUCTS.CA.GDC-TECH.COM"=>["basicConstraints not marked critical"], "/dnQualifier=X5jH73PRiV9VLZCknh46mFpvgBA=/OU=CA.GDC-TECH.COM/O=CA.GDC-TECH.COM/CN=.PRODUCTS.CA.GDC-TECH.COM"=>["basicConstraints not marked critical"], "/dnQualifier=8WpVF0ZLGuBdAYIBY7lxeYTSzYg=/OU=CA.GDC-TECH.COM/O=CA.GDC-TECH.COM/CN=.CA.GDC-TECH.COM"=>["basicConstraints not marked critical"]}
+ Error: PKL 1f4db139-fcde-498c-a028-cb0c54792c99: Signature ❌: Certificate "CS.tdc-bur-user01" expired 3 days ago (Aug 15 2011-Dec 31 2023)
+ Error: PKL 1f4db139-fcde-498c-a028-cb0c54792c99: Signature ❌: Certificate ".tdc-admin-c" expired 2 days ago (Mar 27 2007-Jan 1 2024)
+
 ```
 
 ```text
- Error: Composition incomplete: Broken assets: CPL a278fc5b-47a9-4f31-9a41-a9844eb33668: directcinema.de/Richter_TRL_DCP/a278fc5b-47a9-4f31-9a41-a9844eb33668_cpl.xml: ["8eaaea72-4cd7-4bd1-88ab-06a1cec63a34"]
+ Error: Composition incomplete ❌: Broken assets: CPL a278fc5b-47a9-4f31-9a41-a9844eb33668: directcinema.de/Richter_TRL_DCP/a278fc5b-47a9-4f31-9a41-a9844eb33668_cpl.xml: ["8eaaea72-4cd7-4bd1-88ab-06a1cec63a34"]
 ```
 
 ```text
- Error: Composition incomplete: SMPTE reels require both MainPicture and MainSound: Reel 1 incomplete: CPL 6dc49d56-feab-4975-af3c-e4e8bcd7b003: dcp_crossfade_1_2_3_4_5/cpl.xml
+ Error: Composition incomplete: SMPTE reels require both MainPicture or MainStereoscopicPicture and MainSound: Reel 1 incomplete: CPL 6dc49d56-feab-4975-af3c-e4e8bcd7b003: dcp_crossfade_1_2_3_4_5/cpl.xml
 ```
 
 h3. Hints
@@ -86,8 +86,8 @@ Hints are messages which you may want to look into but which are not considered 
 
 h3. Verbosity and exit codes
 
-* Run "dcp_inspect":https://github.com/wolfgangw/backports#readme with the @-v quiet@ switch to completely turn off output to the console and use its exit codes instead.
+* Use @quiet@, @errors@, @hints@, @info@, @debug@ or @cpl@ to control verbosity. Specify multiple cutouts like @-v errors,info@ (Default: @debug@)
 
-* Use @--verbosity errors@, @hints@, @info@ or @cpl@ to further control verbosity.
+* Run with the @-v quiet@ switch to completely turn off output to the console and use the exit codes instead.
 
 * Use the @--logfile@ option to get back a full report file, independent of your verbosity setting.
