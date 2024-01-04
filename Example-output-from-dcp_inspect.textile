@@ -68,8 +68,13 @@ h3. Hints
 
 Hints are messages which you may want to look into but which are not considered to be errors. Some examples:
 
+```
+ Hint: CPL 63cda776: Reel 2: DCSubtitle: SpotNumber 5: Font is missing 6 glyphs to render "Haben Sie 我们执行任务 oder nicht?" (UTF-8) ❌: ["我", "们", "执", "行", "任", "务"]
+ Hint: CPL 63cda776: Reel 2: DCSubtitle: Font testing/fonts/missing_glyphs/orphee/3c6ac7f0-9207-1e1e-a627-463109669277/Tahoma.ttf is missing some required glyphs ❌
+```
+
 ```text
- Hint: UUID case mismatch: AM 105b8ea3-b689-4fcf-a080-6507930fd7c6 PIRANHA_3D_FTR_S_51_2K_100910_BBM/ASSETMAP: ./PIRANHA_3D_FTR_S_51_2K_100910_BBM/d34ed700-593f-4571-b6c0-27ba258ea302/Piranhas3D_FTR_einUT.xml: Listed: d34ed700-593f-4571-b6c0-27ba258ea302 Asset: D34ED700-593F-4571-B6C0-27BA258EA302
+ Hint: AM 105b8ea3 UUID case mismatch: ./PIRANHA_3D_FTR_S_51_2K_100910_BBM/d34ed700-593f-4571-b6c0-27ba258ea302/Piranhas3D_FTR_einUT.xml: Listed: d34ed700-593f-4571-b6c0-27ba258ea302 Asset: D34ED700-593F-4571-B6C0-27BA258EA302
 ```
 
 ```text
@@ -86,7 +91,7 @@ Hints are messages which you may want to look into but which are not considered 
 
 h3. Verbosity and exit codes
 
-* Use @quiet@, @errors@, @hints@, @info@, @debug@ or @cpl@ to control verbosity. Specify multiple cutouts like @-v errors,info@ (Default: @debug@)
+* Use @quiet@, @errors@, @hints@, @siginfo@, @info@, @debug@ or @cpl@ to control verbosity. Specify multiple cutouts like @-v errors,info@. Default @debug@ which includes everything
 
 * Run with the @-v quiet@ switch to completely turn off output to the console and use the exit codes instead.
 
