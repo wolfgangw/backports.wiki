@@ -94,7 +94,7 @@ h3. Siginfo
 
 h3. Verbosity and exit codes
 
-* Use @quiet@, @errors@, @hints@, @siginfo@, @info@, @debug@ or @cpl@ to control verbosity. Specify multiple cutouts like @-v errors,info@. Default @debug@ which includes everything
+* Use @quiet@, @errors@, @hints@, @siginfo@, @info@, @debug@ or @cpl@ to control verbosity. Specify multiple cutouts like @-v errors,info@. Default is @debug@ which includes everything (may be a bit much for most). @-v info@ will provide a useful summary.
 
 * Run with the @-v quiet@ switch to completely turn off output to the console and use the exit codes instead.
 
