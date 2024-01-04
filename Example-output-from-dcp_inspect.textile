@@ -32,7 +32,7 @@ Here's the composition snippet of a "dcp_inspect":https://github.com/wolfgangw/b
 
 h3. Package trees
 
-You can run "dcp_inspect":https://github.com/wolfgangw/backports#readme to check a whole tree of packages. For example running "dcp_inspect":https://github.com/wolfgangw/backports#readme over my test tree of DCPs (with lots of broken, corrupted or outright weird packages, missing or incomplete assets and compositions, schema errors etc) will produce
+You can run "dcp_inspect":https://github.com/wolfgangw/backports#readme to check a whole tree of packages. For example running "dcp_inspect":https://github.com/wolfgangw/backports#readme over my test tree of DCPs (with lots of broken, corrupted and weird packages, missing or incomplete assets and compositions, schema errors etc) will produce
 
 ```text
 [ 688 error and 76 hint messages omitted here ... ]
@@ -42,26 +42,22 @@ You can run "dcp_inspect":https://github.com/wolfgangw/backports#readme to check
  Info: 688 Errors, 76 Hints
 ```
 
+If you just need an overview, consider using the @--no-hash@ and @--no-audio-analysis@ switches (short form @--nh@ and @--na@) to speed up the inspection.
+
 h3. Error messages
 
-"dcp_inspect":https://github.com/wolfgangw/backports#readme will produce detailed error messages with a 1:1 mapping: Each problem its own message. Some example error messages:
+"dcp_inspect":https://github.com/wolfgangw/backports#readme will produce detailed error messages. Some examples:
 
 ```text
- Error: SMPTE Reel 1: Sound: Missing reference: CPL c1bd51a6-fbba-4768-91d1-283d5fc96a4e: opendcp-test-digest/c1bd51a6-fbba-4768-91d1-283d5fc96a4e_cpl.xml
+ Error: SMPTE Reel 1: Sound: Missing reference: CPL c1bd51a6: opendcp-test-digest/c1bd51a6-fbba-4768-91d1-283d5fc96a4e_cpl.xml
 ```
 
 ```text
- Error: PKL 1f4db139-fcde-498c-a028-cb0c54792c99: Signature ❌: Certificate "CS.tdc-bur-user01" expired 3 days ago (Aug 15 2011-Dec 31 2023)
- Error: PKL 1f4db139-fcde-498c-a028-cb0c54792c99: Signature ❌: Certificate ".tdc-admin-c" expired 2 days ago (Mar 27 2007-Jan 1 2024)
-
+ Error: Composition incomplete ❌: Broken assets: CPL a278fc5b: directcinema.de/Richter_TRL_DCP/a278fc5b-47a9-4f31-9a41-a9844eb33668_cpl.xml: ["8eaaea72-4cd7-4bd1-88ab-06a1cec63a34"]
 ```
 
 ```text
- Error: Composition incomplete ❌: Broken assets: CPL a278fc5b-47a9-4f31-9a41-a9844eb33668: directcinema.de/Richter_TRL_DCP/a278fc5b-47a9-4f31-9a41-a9844eb33668_cpl.xml: ["8eaaea72-4cd7-4bd1-88ab-06a1cec63a34"]
-```
-
-```text
- Error: Composition incomplete: SMPTE reels require both MainPicture or MainStereoscopicPicture and MainSound: Reel 1 incomplete: CPL 6dc49d56-feab-4975-af3c-e4e8bcd7b003: dcp_crossfade_1_2_3_4_5/cpl.xml
+ Error: Composition incomplete: SMPTE reels require both MainPicture or MainStereoscopicPicture and MainSound: Reel 1 incomplete: CPL 6dc49d56: dcp_crossfade_1_2_3_4_5/cpl.xml
 ```
 
 h3. Hints
@@ -82,11 +78,18 @@ Hints are messages which you may want to look into but which are not considered 
 ```
 
 ```text
- Hint: Composition incomplete: Supplemental/VF/External: CPL 046adcd9-e693-4256-88c0-57390baa6960: o_somma_luce/O-SOMMA-LUCE_FTR-1_F_IT-DE_20-IT_2K_ANDOLFI_20100303_MIK_VF2/CPL_046adcd9-e693-4256-88c0-57390baa6960.xml
+ Hint: Composition incomplete: Supplemental/VF/External: CPL 046adcd9: o_somma_luce/O-SOMMA-LUCE_FTR-1_F_IT-DE_20-IT_2K_ANDOLFI_20100303_MIK_VF2/CPL_046adcd9-e693-4256-88c0-57390baa6960.xml
 ```
 
 ```text
  Hint: Composition type: Mixed: Supplemental/VF/External: CPL bffdf82a-a475-4219-8ede-d9b0a28dad29: dcp_subtitles_interop_pngs/cpl.xml: ["SMPTE", "SMPTE", "SMPTE", "Interop"]
+```
+
+h3. Siginfo
+
+```text
+ Siginfo: PKL 9b97962a: Signature: Certificate "CS.EASYDCPCREATOR.v3411..FILMMUSEUM.INFO sinfthkEo7R3zuByoGGkMVf6WvY=" will expire in over 7 years (Nov 21 2018-Jun 14 2031)
+ Siginfo: PKL 1f4db139: Signature: Certificate "CS.tdc-bur-user01 YRd+sTvdGLiCjxFoCADU4YBtqoI=" expired 5 days ago (Aug 15 2011-Dec 31 2023)
 ```
 
 h3. Verbosity and exit codes
