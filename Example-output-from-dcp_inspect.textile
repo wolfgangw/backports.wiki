@@ -81,15 +81,20 @@ Hints are messages which you may want to look into but which are not considered 
  Hint: Composition incomplete: Supplemental/VF/External: CPL 046adcd9: o_somma_luce/O-SOMMA-LUCE_FTR-1_F_IT-DE_20-IT_2K_ANDOLFI_20100303_MIK_VF2/CPL_046adcd9-e693-4256-88c0-57390baa6960.xml
 ```
 
-```text
- Hint: Composition type: Mixed: Supplemental/VF/External: CPL bffdf82a-a475-4219-8ede-d9b0a28dad29: dcp_subtitles_interop_pngs/cpl.xml: ["SMPTE", "SMPTE", "SMPTE", "Interop"]
+```
+ Hint: Found 1 file outside of AM (GREEN-3840X2160): AM b554866a-0f0e-41cb-a73c-47c55bd937db: "cinemaslides_2015-04-09T06_53_18+02_00.readme"
 ```
 
 h3. Siginfo
 
-```text
- Siginfo: PKL 9b97962a: Signature: Certificate "CS.EASYDCPCREATOR.v3411..FILMMUSEUM.INFO sinfthkEo7R3zuByoGGkMVf6WvY=" will expire in over 7 years (Nov 21 2018-Jun 14 2031)
- Siginfo: PKL 1f4db139: Signature: Certificate "CS.tdc-bur-user01 YRd+sTvdGLiCjxFoCADU4YBtqoI=" expired 5 days ago (Aug 15 2011-Dec 31 2023)
+`dcp_inspect` performs extensive checks of all related signature elements. In addition there is this Siginfo section, which provides expiry info about the involved certificates.
+
+```
+ Siginfo: CPL 63cda776-4c05-4ae3-888c-03c4aff22eda: Signature: Certificate "(LvQSOq.. < Qf4HGT..) CS.DMSJP2K-80033.DC.DC2.INTEROP" will expire in almost 2 years (Jan 1 2007-Dec 31 2025)
+ Siginfo: CPL 63cda776-4c05-4ae3-888c-03c4aff22eda: Signature: Certificate "(Qf4HGT.. < 10IWnv..) .DC.DMS.DC2.INTEROP" will expire in almost 2 years (Jan 1 2007-Dec 31 2025)
+ Siginfo: CPL 63cda776-4c05-4ae3-888c-03c4aff22eda: Signature: Certificate "(10IWnv.. < k2+ZCf..) .DMS.DC2.INTEROP" will expire in almost 2 years (Jan 1 2007-Dec 31 2025)
+ Siginfo: CPL 63cda776-4c05-4ae3-888c-03c4aff22eda: Signature: Certificate "(k2+ZCf.. < K9jID4..) .PRODUCTS.DC2.INTEROP" will expire in almost 2 years (Jan 1 2007-Dec 31 2025)
+ Siginfo: CPL 63cda776-4c05-4ae3-888c-03c4aff22eda: Signature: Certificate "(K9jID4.. < K9jID4..) .ROOT.DC2.INTEROP" will expire in almost 2 years (Jan 1 2007-Dec 31 2025)
 ```
 
 h3. Verbosity and exit codes
